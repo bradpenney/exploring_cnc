@@ -1,6 +1,6 @@
 ---
 date: "2026-07-08 00:00"
-title: "Exploring CNC"
+title: "CNC Machining from First Principles"
 description: "CNC machining from first principles — coordinate systems, G-code, CAD/CAM with FreeCAD, and open-source machine control. Real cuts, real numbers, no prior knowledge assumed."
 ---
 
