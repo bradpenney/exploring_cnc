@@ -109,18 +109,10 @@ You don't read a generated file top to bottom like prose. Instead:
 2. **Treat a run of `G1` lines as one continuous cut**, not as individual moves to inspect one by one. If the coordinates are changing by fractions of a millimeter, it's a curve being approximated — not something to trace line by line.
 3. **Watch for a new `F` or `S` value** — that's the moment feed rate or spindle speed actually changes, which is worth noticing; everything between changes is just "more of the same."
 
-```mermaid
-graph LR
-    A["M3 S18000\n(spindle on)"]:::amber --> B["Rapid to\nStart Point"]:::standard
-    B --> C["Long Run of G1 Lines\n(the actual cut)"]:::darker
-    C --> D["Retract, Rapid\nto Next Area"]:::standard
-    D --> E["M5\n(spindle off)"]:::success
-
-    classDef amber fill:#d97706,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    classDef standard fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    classDef darker fill:#1a202c,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    classDef success fill:#2f855a,stroke:#cbd5e0,stroke-width:2px,color:#fff
-```
+<figure markdown>
+![The shape of a job, as the Z axis moves over time. M3 S18000 turns the spindle on at safe height. A G0 rapid moves to the start point, never through material. G1 Z-5 at F300 plunges into the stock, a long run of G1 lines at F800 does the actual cut, then the bit retracts and a G0 rapid moves to the next area, where the pattern repeats. M5 turns the spindle off at the end. Read a file by its skeleton first: M3 near the top, M5 at the bottom, the G1 bulk in between.](images/reading_gcode_basics/job_skeleton.svg){ width="900" }
+<figcaption>The profile is schematic; the codes and values are the example file’s own.</figcaption>
+</figure>
 
 That's the shape of nearly every job: spindle on, rapid into position, a long block of feed-rate-limited cutting, then spindle off. Once you can spot that shape, the thousands of lines in between stop being intimidating — they're just the details of the cut you already understand.
 

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>Two zeros on a machine bed, seen from above. Machine zero sits at the home corner of the frame: it is found by homing and never moves. Work zero, G54, is set on a corner of the stock, which moves every time it is clamped; G54 is stored as an offset from machine zero. The order: home the machine, once per session; jog to the stock and set G54, usually at a top corner, every new clamp; run the G-code, with every coordinate measured from G54, every job. If the stock shifts, redo step 2, not step 1.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3748" stop-opacity="0.45"/><stop offset="1" stop-color="#1a202c" stop-opacity="0.15"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="430" rx="14" fill="url(#panel)" stroke="#4a5568" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#fbbf24" text-anchor="middle" font-weight="bold">Two zeros: one fixed to the frame, one you set on the stock</text>
+<rect x="50" y="90" width="440" height="300" rx="8" fill="#2a2f3a" stroke="#718096" stroke-width="2"/>
+<line x1="123" y1="92" x2="123" y2="388" stroke="#718096" stroke-opacity="0.25"/>
+<line x1="196" y1="92" x2="196" y2="388" stroke="#718096" stroke-opacity="0.25"/>
+<line x1="269" y1="92" x2="269" y2="388" stroke="#718096" stroke-opacity="0.25"/>
+<line x1="342" y1="92" x2="342" y2="388" stroke="#718096" stroke-opacity="0.25"/>
+<line x1="415" y1="92" x2="415" y2="388" stroke="#718096" stroke-opacity="0.25"/>
+<text x="270.0" y="410.0" font-size="11" fill="#a0aec0" text-anchor="middle" font-weight="normal" font-style="italic">machine bed (top view)</text>
+<circle cx="70" cy="112" r="16" fill="url(#glow)"/>
+<circle cx="70" cy="112" r="7" fill="#fc8181" stroke="#1a202c" stroke-width="2"/>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="58.0" y="98.0" font-size="12" fill="#fc8181" text-anchor="start" font-weight="bold">Machine zero</text>
+<text x="64.0" y="136.0" font-size="10" fill="#a0aec0" text-anchor="start" font-weight="normal" font-style="italic">found by homing,</text>
+<text x="64.0" y="150.0" font-size="10" fill="#a0aec0" text-anchor="start" font-weight="normal" font-style="italic">never moves</text>
+<rect x="230" y="200" width="200" height="140" rx="4" fill="#7a4f05" stroke="#f59e0b" stroke-width="2"/>
+<text x="330.0" y="300.0" font-size="12" fill="#fbbf24" text-anchor="middle" font-weight="bold">your stock</text>
+<text x="330.0" y="318.0" font-size="10" fill="#a0aec0" text-anchor="middle" font-weight="normal" font-style="italic">moves every clamp</text>
+<path d="M80,112 C170,108 210,150 230,202" fill="none" stroke="#9f7aea" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="190.0" y="126.0" font-size="11" fill="#9f7aea" text-anchor="middle" font-weight="bold">G54 offset</text>
+<circle cx="238" cy="212" r="16" fill="url(#glow)"/>
+<circle cx="238" cy="212" r="7" fill="#48bb78" stroke="#1a202c" stroke-width="2"/>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="226.0" y="198.0" font-size="12" fill="#48bb78" text-anchor="start" font-weight="bold">Work zero (G54)</text>
+<rect x="530" y="96" width="330" height="70" rx="10" fill="#fc8181" fill-opacity="0.15" stroke="#fc8181" stroke-width="2"/>
+<circle cx="556" cy="131" r="14" fill="#fc8181"/>
+<text x="556.0" y="136.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="bold">1</text>
+<text x="580.0" y="120.0" font-size="13" fill="#e6e6e6" text-anchor="start" font-weight="bold">Home the machine</text>
+<text x="580.0" y="138.0" font-size="10" fill="#a0aec0" text-anchor="start" font-weight="normal" font-style="italic">finds machine zero</text>
+<text x="580.0" y="155.0" font-size="10" fill="#fc8181" text-anchor="start" font-weight="bold">once per session</text>
+<line x1="695.0" y1="168.0" x2="695.0" y2="190.0" stroke="#718096" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="530" y="192" width="330" height="70" rx="10" fill="#48bb78" fill-opacity="0.15" stroke="#48bb78" stroke-width="2"/>
+<circle cx="556" cy="227" r="14" fill="#48bb78"/>
+<text x="556.0" y="232.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="bold">2</text>
+<text x="580.0" y="216.0" font-size="13" fill="#e6e6e6" text-anchor="start" font-weight="bold">Jog to the stock, set G54</text>
+<text x="580.0" y="234.0" font-size="10" fill="#a0aec0" text-anchor="start" font-weight="normal" font-style="italic">usually a top corner, X0 Y0 Z0</text>
+<text x="580.0" y="251.0" font-size="10" fill="#48bb78" text-anchor="start" font-weight="bold">every new clamp</text>
+<line x1="695.0" y1="264.0" x2="695.0" y2="286.0" stroke="#718096" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="530" y="288" width="330" height="70" rx="10" fill="#4299e1" fill-opacity="0.15" stroke="#4299e1" stroke-width="2"/>
+<circle cx="556" cy="323" r="14" fill="#4299e1"/>
+<text x="556.0" y="328.0" font-size="13" fill="#1a202c" text-anchor="middle" font-weight="bold">3</text>
+<text x="580.0" y="312.0" font-size="13" fill="#e6e6e6" text-anchor="start" font-weight="bold">Run the G-code</text>
+<text x="580.0" y="330.0" font-size="10" fill="#a0aec0" text-anchor="start" font-weight="normal" font-style="italic">every coordinate measured from G54</text>
+<text x="580.0" y="347.0" font-size="10" fill="#4299e1" text-anchor="start" font-weight="bold">every job</text>
+<text x="695.0" y="410.0" font-size="12" fill="#fbbf24" text-anchor="middle" font-weight="bold">Stock shifted? Redo step 2, not step 1.</text>
+</svg>

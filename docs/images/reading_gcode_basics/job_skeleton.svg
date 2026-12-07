@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" role="img" font-family="IBM Plex Sans, Helvetica, Arial, sans-serif">
+<title>The shape of a job, as the Z axis moves over time. M3 S18000 turns the spindle on at safe height. A G0 rapid moves to the start point, never through material. G1 Z-5 at F300 plunges into the stock, a long run of G1 lines at F800 does the actual cut, then the bit retracts and a G0 rapid moves to the next area, where the pattern repeats. M5 turns the spindle off at the end. Read a file by its skeleton first: M3 near the top, M5 at the bottom, the G1 bulk in between.</title>
+<defs><radialGradient id="eball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#cbd5e0"/><stop offset="1" stop-color="#4a5568"/></radialGradient><radialGradient id="vball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff7e0"/><stop offset="0.45" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/></radialGradient><radialGradient id="core" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#e2e8f0"/><stop offset="0.45" stop-color="#718096"/><stop offset="1" stop-color="#1a202c"/></radialGradient><radialGradient id="silverball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffffff"/><stop offset="0.45" stop-color="#c0c6cf"/><stop offset="1" stop-color="#5a6270"/></radialGradient><radialGradient id="copperball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#ffd2b0"/><stop offset="0.45" stop-color="#c8733c"/><stop offset="1" stop-color="#5e2b10"/></radialGradient><radialGradient id="goldball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#fff3b0"/><stop offset="0.45" stop-color="#e6b422"/><stop offset="1" stop-color="#7a5a00"/></radialGradient><radialGradient id="alball" cx="35%" cy="32%" r="70%"><stop offset="0" stop-color="#f0f6ff"/><stop offset="0.45" stop-color="#a8b8cc"/><stop offset="1" stop-color="#4a5868"/></radialGradient><radialGradient id="glow" r="50%"><stop offset="0" stop-color="#f59e0b" stop-opacity="0.55"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient><linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2d3748" stop-opacity="0.45"/><stop offset="1" stop-color="#1a202c" stop-opacity="0.15"/></linearGradient><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.45"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0.05"/><stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.35"/></linearGradient><filter id="softglow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#f59e0b"/></marker></defs>
+<rect x="15" y="15" width="870" height="410" rx="14" fill="url(#panel)" stroke="#4a5568" stroke-opacity="0.6"/>
+<text x="450.0" y="48.0" font-size="16" fill="#fbbf24" text-anchor="middle" font-weight="bold">The shape of a job: what the Z axis does between M3 and M5</text>
+<rect x="70" y="230" width="790" height="110" fill="#623f04" stroke="#f59e0b" stroke-opacity="0.5"/>
+<text x="854.0" y="332.0" font-size="10" fill="#fbbf24" text-anchor="end" font-weight="normal" font-style="italic">stock</text>
+<line x1="70" y1="150" x2="860" y2="150" stroke="#718096" stroke-dasharray="3 5"/>
+<text x="360.0" y="144.0" font-size="10" fill="#a0aec0" text-anchor="start" font-weight="normal" font-style="italic">safe height</text>
+<text x="74.0" y="224.0" font-size="10" fill="#a0aec0" text-anchor="start" font-weight="normal" font-style="italic">Z0, top of stock</text>
+<text x="74.0" y="304.0" font-size="10" fill="#a0aec0" text-anchor="start" font-weight="normal" font-style="italic">Z-5</text>
+<line x1="130" y1="150" x2="230" y2="150" stroke="#4299e1" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 6"/>
+<line x1="230" y1="150" x2="230" y2="290" stroke="#d69e2e" stroke-width="4" stroke-linecap="round"/>
+<line x1="230" y1="290" x2="480" y2="290" stroke="#48bb78" stroke-width="4" stroke-linecap="round"/>
+<line x1="480" y1="290" x2="480" y2="150" stroke="#d69e2e" stroke-width="4" stroke-linecap="round"/>
+<line x1="480" y1="150" x2="590" y2="150" stroke="#4299e1" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 6"/>
+<line x1="590" y1="150" x2="590" y2="290" stroke="#d69e2e" stroke-width="4" stroke-linecap="round"/>
+<line x1="590" y1="290" x2="770" y2="290" stroke="#48bb78" stroke-width="4" stroke-linecap="round"/>
+<line x1="770" y1="290" x2="770" y2="150" stroke="#d69e2e" stroke-width="4" stroke-linecap="round"/>
+<line x1="237" y1="285" x2="237" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="251" y1="285" x2="251" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="265" y1="285" x2="265" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="279" y1="285" x2="279" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="293" y1="285" x2="293" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="307" y1="285" x2="307" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="321" y1="285" x2="321" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="335" y1="285" x2="335" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="349" y1="285" x2="349" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="363" y1="285" x2="363" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="377" y1="285" x2="377" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="391" y1="285" x2="391" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="405" y1="285" x2="405" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="419" y1="285" x2="419" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="433" y1="285" x2="433" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="447" y1="285" x2="447" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="461" y1="285" x2="461" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="597" y1="285" x2="597" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="611" y1="285" x2="611" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="625" y1="285" x2="625" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="639" y1="285" x2="639" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="653" y1="285" x2="653" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="667" y1="285" x2="667" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="681" y1="285" x2="681" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="695" y1="285" x2="695" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="709" y1="285" x2="709" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="723" y1="285" x2="723" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="737" y1="285" x2="737" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<line x1="751" y1="285" x2="751" y2="295" stroke="#48bb78" stroke-opacity="0.6"/>
+<circle cx="130" cy="150" r="9" fill="#f59e0b"/>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="130.0" y="132.0" font-size="12" fill="#fbbf24" text-anchor="middle" font-weight="bold">M3 S18000</text>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="130.0" y="174.0" font-size="10" fill="#a0aec0" text-anchor="middle" font-weight="normal" font-style="italic">spindle on</text>
+<circle cx="800" cy="150" r="9" fill="#fc8181"/>
+<line x1="770" y1="150" x2="800" y2="150" stroke="#4299e1" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 6"/>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="800.0" y="132.0" font-size="12" fill="#fc8181" text-anchor="middle" font-weight="bold">M5</text>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="800.0" y="174.0" font-size="10" fill="#a0aec0" text-anchor="middle" font-weight="normal" font-style="italic">spindle off</text>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="180.0" y="132.0" font-size="11" fill="#4299e1" text-anchor="middle" font-weight="bold">G0</text>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="535.0" y="132.0" font-size="11" fill="#4299e1" text-anchor="middle" font-weight="bold">G0 rapid to next area</text>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="258.0" y="205.0" font-size="11" fill="#d69e2e" text-anchor="start" font-weight="bold">G1 Z-5 F300</text>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="258.0" y="220.0" font-size="10" fill="#a0aec0" text-anchor="start" font-weight="normal" font-style="italic">plunge</text>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="355.0" y="276.0" font-size="11" fill="#48bb78" text-anchor="middle" font-weight="bold">long run of G1 lines, F800</text>
+<text paint-order="stroke" stroke="#252c39" stroke-width="5" stroke-linejoin="round" x="492.0" y="205.0" font-size="10" fill="#d69e2e" text-anchor="start" font-weight="normal" font-style="italic">retract</text>
+<line x1="90" y1="370" x2="130" y2="370" stroke="#4299e1" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+<text x="140.0" y="374.0" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">G0: rapid, never in material</text>
+<line x1="350" y1="370" x2="390" y2="370" stroke="#d69e2e" stroke-width="3" stroke-linecap="round"/>
+<text x="400.0" y="374.0" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">G1 in Z: plunge or retract</text>
+<line x1="610" y1="370" x2="650" y2="370" stroke="#48bb78" stroke-width="3" stroke-linecap="round"/>
+<text x="660.0" y="374.0" font-size="11" fill="#e6e6e6" text-anchor="start" font-weight="normal">G1 in X/Y: the actual cut</text>
+<text x="450.0" y="404.0" font-size="11" fill="#a0aec0" text-anchor="middle" font-weight="normal" font-style="italic">Read a file by its skeleton first: M3 near the top, M5 at the bottom, the G1 bulk in between.</text>
+</svg>

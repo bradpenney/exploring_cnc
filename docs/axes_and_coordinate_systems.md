@@ -59,17 +59,10 @@ That's the problem **Work Zero** solves. You jog the machine to a specific point
 
     Every coordinate in a G-code file is measured **from work zero**, not machine zero. That's the whole point: the same G-code file cuts correctly no matter where on the table your stock happens to be clamped, because the file only knows about `G54`, and you're the one who tells the machine where `G54` is today.
 
-```mermaid
-graph TD
-    A["Home the Machine\n(finds Machine Zero)"]:::darker --> B["Jog to Your Stock,\nSet Work Zero (G54)"]:::amber
-    B --> C["Run the G-code\n(measured from Work Zero)"]:::standard
-    C --> D["Toolpath Cuts\nthe Part"]:::success
-
-    classDef darker fill:#1a202c,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    classDef amber fill:#d97706,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    classDef standard fill:#2d3748,stroke:#cbd5e0,stroke-width:2px,color:#fff
-    classDef success fill:#2f855a,stroke:#cbd5e0,stroke-width:2px,color:#fff
-```
+<figure markdown>
+![Two zeros on a machine bed, seen from above. Machine zero sits at the home corner of the frame: it is found by homing and never moves. Work zero, G54, is set on a corner of the stock, which moves every time it is clamped; G54 is stored as an offset from machine zero. The order: home the machine, once per session; jog to the stock and set G54, usually at a top corner, every new clamp; run the G-code, with every coordinate measured from G54, every job. If the stock shifts, redo step 2, not step 1.](images/axes_and_coordinate_systems/work_zero.svg){ width="900" }
+<figcaption>Homing happens once; work zero moves with the stock.</figcaption>
+</figure>
 
 Notice machine zero only shows up once, at the very start. After homing, everything else — jogging, setting work zero, running the job — happens relative to whatever `G54` you set.
 
