@@ -54,14 +54,7 @@ Articles are grouped into **topics**, the subjects of CNC work, like coordinate 
 
 ## Part of the BradPenney.io Network
 
-This site is part of a family of progressive technical learning resources:
-
-- [Exploring Electronics](https://electronics.bradpenney.io) — Electronics and physical computing from first principles
-- [Exploring Radio](https://radio.bradpenney.io) — Canadian amateur radio from first principles, from the Basic exam onward
-- [Exploring Linux](https://linux.bradpenney.io) — Linux for developers and platform engineers
-- [Exploring Python](https://python.bradpenney.io) — Python automation for platform engineers
-- [Exploring Computer Science](https://cs.bradpenney.io) — CS theory for working engineers
-- [Exploring Kubernetes](https://k8s.bradpenney.io) — Kubernetes for platform engineers
+--8<-- "snippets/network.md"
 
 ## Subscribe by RSS
 
